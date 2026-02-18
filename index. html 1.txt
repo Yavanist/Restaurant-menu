@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Restaurant</title>
+    <style>
+        /* Reset some default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f3e9;
+            color: #333;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #b22222;
+        }
+
+        .menu-section {
+            margin-bottom: 30px;
+        }
+
+        .menu-section h2 {
+            font-size: 1.8em;
+            border-bottom: 2px solid #b22222;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding: 5px 0;
+            border-bottom: 1px dotted #ccc;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        /* Responsive Styling */
+        @media (max-width: 600px) {
+            .menu-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .menu-item span {
+                margin-top: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Delicious Bites Restaurant</h1>
+    </header>
+
+    <section class="menu-section">
+        <h2>Starters</h2>
+        <div class="menu-item">
+            <span>Bruschetta</span>
+            <span>$5</span>
+        </div>
+        <div class="menu-item">
+            <span>Garlic Bread</span>
+            <span>$4</span>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Main Course</h2>
+        <div class="menu-item">
+            <span>Grilled Chicken</span>
+            <span>$12</span>
+        </div>
+        <div class="menu-item">
+            <span>Spaghetti Carbonara</span>
+            <span>$10</span>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>Drinks</h2>
+        <div class="menu-item">
+            <span>Coke</span>
+            <span>$2</span>
+        </div>
+        <div class="menu-item">
+            <span>Orange Juice</span>
+            <span>$3</span>
+        </div>
+    </section>
+
+</body>
+</html>
